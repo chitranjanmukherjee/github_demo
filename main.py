@@ -1,1 +1,1 @@
-"new first line"
+print("Hello World")
